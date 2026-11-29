@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/the-state-of-allocators-in-2026-finally-stabilised",
+  "cover": "/blog-covers/the-state-of-allocators-in-2026-finally-stabilised.png",
+  "title": "The State of Allocators in 2026 – Finally Stabilised",
+  "sources": [
+    "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+    "https://yogthos.net/posts/2026-11-28-native-regions.html",
+    "https://datastar-instant-intent.ndyg.cross.stream/corrosive/"
+  ],
+  "x": "Rust’s custom allocator API finally left “experimental” after ten years, stabilizing in Rust 1.100.  \n\n2/ A bump arena reserves a single 32 MiB block once and then hands out allocations with just a few integer ops – O(1) per allocation.  \n\n3/ When the arena is dropped it calls Global.deallocate a single time, regardless of how many objects were allocated.  \n\nFull breakdown with sources on the blog https://buildwithsaksham.in/blog/the-state-of-allocators-in-2026-finally-stabilised",
+  "threads": "Did you see Rust 1.100 finally made custom allocators stable after a decade?  \nNow you can drop a bump arena straight into a request handler and free everything in one go, no nightly tricks needed.  \nCould this simplify high‑throughput services for you?  \nhttps://buildwithsaksham.in/blog/the-state-of-allocators-in-2026-finally-stabilised",
+  "linkedin": "Rust 1.100 finally brings a stable custom allocator API after ten years of experimental crates, closing a long‑standing gap with C++ and Zig.\n\nThe MVP defines the Allocator trait, a Global wrapper, and Layout‑based allocate/deallocate methods, enabling patterns like a bump arena that reserves a single 32 MiB block and serves thousands of short‑lived objects with only a few integer operations per allocation.\n\nAlongside the allocator, Rust 1.100 also introduced the never type (`!`) and other unrelated language improvements, but the allocator stabilisation was repeatedly highlighted as the “monumental” change for systems programming.\n\n“Custom allocators finally put Rust on equal footing with system languages.”  \n\nThis matters because developers can now achieve deterministic, low‑overhead memory management without unsafe hacks, improving latency for bursty workloads such as handling a single web request or database query.\n\nThe API is intentionally modest; it provides the core trait and global wrapper but does not yet cover more advanced features, so ecosystem crates will need to build on this foundation.\n\nHow will you start using a stable bump arena or custom pool in your next Rust project?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/the-state-of-allocators-in-2026-finally-stabilised"
+}
