@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/nvdriver-a-clean-room-open-source-rust-linux-kernel-driver-f",
+  "cover": "/blog-covers/nvdriver-a-clean-room-open-source-rust-linux-kernel-driver-f.png",
+  "title": "Nvdriver: A Clean‑Room, Open‑Source Rust Linux Kernel Driver for Nvidia GPUs",
+  "sources": [
+    "https://github.com/QuixiAI/nvdriver",
+    "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  ],
+  "x": "A clean‑room Rust driver just unlocked 26% more memory bandwidth on a Tesla V100—no firmware flash required.  \n\n2/ It removes NVIDIA’s artificial locks, enabling PCIe BAR1 P2P, Resizable BAR, GPUDirect RDMA and unrestricted NVENC sessions.  \n\n3/ The driver works as a drop‑in replacement for the proprietary stack, supporting everything from Maxwell GPUs to the latest GSP‑RM architectures.  \n\nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/nvdriver-a-clean-room-open-source-rust-linux-kernel-driver-f",
+  "threads": "Hey, have you seen the new open‑source Rust driver for NVIDIA GPUs?  \nIt boosts V100 memory bandwidth by over 26% and lifts all the usual software locks.  \nYou can run CUDA, PyTorch, and even nvidia‑smi without any patches.  \nWhat do you think about swapping the closed driver for this?  \nhttps://buildwithsaksham.in/blog/nvdriver-a-clean-room-open-source-rust-linux-kernel-driver-f",
+  "linkedin": "Nvidia’s proprietary driver just got a serious challenger: a clean‑room, open‑source Rust kernel driver released on GitHub.\n\nEarly tests on a Tesla V100 show a 26.2 % increase in memory bandwidth, raising HBM2 clocks from 877.5 MHz to 1 107 MHz and delivering roughly 1 041.7 GB/s per GPU.\n\nBeyond the memory boost, the driver eliminates vendor‑imposed software locks, unlocking PCIe BAR1 peer‑to‑peer, Resizable BAR, GPUDirect RDMA and unrestricted NVENC sessions across generations from Maxwell to the newest GSP‑RM GPUs.\n\n“Full hardware control without proprietary code.”  \n\nThis matters because developers can now fully exploit their GPU hardware, improving performance for AI training, video encoding, and multi‑GPU workloads without waiting for NVIDIA to lift its restrictions.\n\nThe data reflects early benchmarks on a single V100; broader testing across different models and workloads is still pending.\n\nHow would unrestricted NVENC and GPUDirect RDMA change your GPU‑centric projects?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/nvdriver-a-clean-room-open-source-rust-linux-kernel-driver-f"
+}
