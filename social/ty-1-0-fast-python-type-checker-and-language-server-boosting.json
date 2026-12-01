@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/ty-1-0-fast-python-type-checker-and-language-server-boosting",
+  "cover": "/blog-covers/ty-1-0-fast-python-type-checker-and-language-server-boosting.png",
+  "title": "Ty 1.0: Fast Python Type Checker and Language Server – Boosting Developer Productivity",
+  "sources": [
+    "https://astral.sh/blog/ty-1.0",
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+  ],
+  "x": "1/ Ty 1.0 just hit 1.0 and is now the default type checker at OpenAI, delivering a median 24× speedup and a 73 % drop in peak memory.\n\n2/ In Astral’s benchmarks Ty topped 16 of 18 projects, beating Pyright and mypy on raw checking time and live‑editor updates.\n\n3/ Ty recorded only 14 false positives and 13 false negatives on the Python typing conformance suite, far fewer than mypy’s 190 FP and 109 FN.\n\nFull breakdown with sources: https://buildwithsaksham.in/blog/ty-1-0-fast-python-type-checker-and-language-server-boosting",
+  "threads": "Hey, have you seen the new Ty 1.0 release?  \nIt’s built in Rust and gives a 24× speed boost over the tools we usually use.  \nOpenAI just made it their default checker, and the error rates are dramatically lower.  \nThink it could replace your current type checker?  \nhttps://buildwithsaksham.in/blog/ty-1-0-fast-python-type-checker-and-language-server-boosting",
+  "linkedin": "OpenAI has just made Ty 1.0 its default Python type checker, and the performance numbers are staggering.\n\nThe release promises a median 24× speedup in type‑checking time and a 73 % reduction in peak memory usage compared with the previous internal checker. In Astral’s own benchmarks Ty was the fastest on 16 of 18 real‑world projects, outpacing both Pyright and mypy on raw checking time and live‑editor updates.\n\nBeyond raw speed, Ty’s correctness metrics show only 14 false positives and 13 false negatives on the Python typing conformance suite, a sharp contrast to mypy’s 190 false positives and 109 false negatives.\n\n“Ty delivers faster, more accurate type checking without sacrificing developer experience.”  \n\nThese improvements translate into faster CI pipelines, lower infrastructure costs, and near‑instant feedback in editors, which can significantly reduce context‑switching for developers.\n\nThe data reflects a specific set of benchmark projects and may not capture every edge case in all codebases.\n\nHow might a 24× speedup change your team’s workflow?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/ty-1-0-fast-python-type-checker-and-language-server-boosting"
+}
