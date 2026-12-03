@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/truss-a-programming-language-optimized-for-agent-written-sof",
+  "cover": "/blog-covers/truss-a-programming-language-optimized-for-agent-written-sof.png",
+  "title": "Truss: A Programming Language Optimized for Agent-Written Software",
+  "sources": [
+    "https://github.com/finiteloop/truss",
+    "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+  ],
+  "x": "Truss just hit GitHub and already has 604 ★ and 40 forks, a prototype language built for AI agents.  \n2/ It treats verification as a first‑class step, requiring proofs for every contract before code runs.  \n3/ The compiler stitches together these proofs, delivering end‑to‑end correctness without re‑checking each provider.  \nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/truss-a-programming-language-optimized-for-agent-written-sof",
+  "threads": "Hey, have you seen Truss on GitHub?  \nIt’s a new language designed for AI agents, not humans.  \nAlready 604 stars and 40 forks, and it forces formal verification at compile time.  \nThink this could change how we trust AI‑generated code?  \nhttps://buildwithsaksham.in/blog/truss-a-programming-language-optimized-for-agent-written-sof",
+  "linkedin": "What if a programming language were built for AI agents instead of human developers? Truss, a new open‑source project on GitHub, flips the traditional model on its head.\n\nThe repository shows 604 stars and 40 forks, indicating early community interest in a language that requires formal proofs for every contract before code can be compiled.\n\nThe source tree includes a compiler, a standard library of contracts, example programs, and a verification subsystem that generates and stores proofs alongside providers. The compiler then composes these proofs to guarantee overall program correctness without redundant checks.\n\n“Verification‑first” means the heavy reasoning cost is paid during authoring, a trade‑off that AI agents can absorb but humans typically avoid.\n\nThis approach could lead to software that is more reliable, secure, and performant, especially as AI‑generated code becomes more prevalent.\n\nThe data reflects a prototype stage: only eight commits exist, all on the default branch, and the contributor count remains low.\n\nCould verification‑centric languages become the foundation for trustworthy AI‑written software?\n\nFull breakdown with sources: https://buildwithsaksham.in/blog/truss-a-programming-language-optimized-for-agent-written-sof"
+}
