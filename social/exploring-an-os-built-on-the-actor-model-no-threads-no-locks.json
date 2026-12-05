@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/exploring-an-os-built-on-the-actor-model-no-threads-no-locks",
+  "cover": "/blog-covers/exploring-an-os-built-on-the-actor-model-no-threads-no-locks.png",
+  "title": "Exploring an OS Built on the Actor Model: No Threads, No Locks, Just Actors",
+  "sources": [
+    "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "https://an.dywa.ng/ecc.html",
+    "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/"
+  ],
+  "x": "1/ A kernel with zero threads and zero mutexes? DbgOS runs entirely on actors.  \n2/ Every OS component is an isolated actor with its own mailbox, eliminating shared mutable state.  \n3/ Modules carry auto‑generated metadata, enabling hot‑swap of code without losing state.  \nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/exploring-an-os-built-on-the-actor-model-no-threads-no-locks",
+  "threads": "Ever thought an OS could ditch threads completely?  \nDbgOS treats every driver and service as a message‑driven actor.  \nThat means no locks, no race conditions, and you can swap modules on the fly.  \nWhat would a thread‑free kernel mean for your projects?  \nhttps://buildwithsaksham.in/blog/exploring-an-os-built-on-the-actor-model-no-threads-no-locks",
+  "linkedin": "TimDbg announced a bold experiment: an operating system built without any threads or mutexes, relying solely on the actor model.\n\nDbgOS runs every component—keyboard handling, network stacks, user services—as lightweight actors that communicate only through message passing, completely removing shared mutable state.\n\nModules are packaged as ELF binaries that include automatically generated type metadata. This metadata lets the kernel serialize, migrate, and hot‑swap actor state across version updates without losing in‑flight data.\n\n“Each actor owns a mailbox; the only way it can affect others is by sending a message.”  \n\nEliminating threads and locks reduces classic concurrency bugs such as race conditions, deadlocks, and priority inversions, making the kernel’s core logic more robust and easier to verify.\n\nThe design still depends on the correctness of the generated metadata and migration code; errors there could affect state consistency during hot‑swaps.\n\nCould a thread‑free, lock‑free kernel be the future of low‑level system design?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/exploring-an-os-built-on-the-actor-model-no-threads-no-locks"
+}
