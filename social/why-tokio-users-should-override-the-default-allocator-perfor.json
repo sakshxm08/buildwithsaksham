@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/why-tokio-users-should-override-the-default-allocator-perfor",
+  "cover": "/blog-covers/why-tokio-users-should-override-the-default-allocator-perfor.png",
+  "title": "Why Tokio Users Should Override the Default Allocator – Performance Gains and Best Practices",
+  "sources": [
+    "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+    "https://carol-lyh.github.io/Jeveration/",
+    "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4"
+  ],
+  "x": "1/ Swapping glibc’s malloc for tikv‑jemallocator cut median (de)serialization latency by **more than 50 %** in a Tokio service.\n\n2/ The 99th‑percentile latency dropped roughly **40 %** after the allocator change.\n\n3/ The entire fix is just two lines of code: a `#[global_allocator]` static declaration.\n\n4/ The full breakdown with sources is on the blog https://buildwithsaksham.in/blog/why-tokio-users-should-override-the-default-allocator-perfor",
+  "threads": "Hey, did you know that just swapping the global allocator in a Tokio‑based Rust service can halve median latency?  \nAnd the tail latency improves by about 40 % too.  \nAll it takes is a two‑line change at the crate root.  \nCurious to see the numbers?  \nhttps://buildwithsaksham.in/blog/why-tokio-users-should-override-the-default-allocator-perfor",
+  "linkedin": "What if a two‑line code change could halve the median latency of a high‑throughput Tokio service? Matthew Pope’s recent analysis shows exactly that.\n\nReplacing the default glibc allocator with tikv‑jemallocator reduced the median (de)serialization latency by more than 50 %. The same change also shaved roughly 40 % off the 99th‑percentile latency, tightening the tail of the distribution.\n\nBeyond the allocator swap, the team also tuned thread‑pool sizing and reduced contention in business‑logic workers, but those required more invasive changes. The allocator change alone delivered the biggest immediate win with minimal code churn.\n\n“Allocator contention was the hidden bottleneck.”  \n\nThis matters because allocator contention adds microseconds per allocation that accumulate across hundreds of allocations per request, pushing latency beyond service‑level objectives in highly concurrent workloads.\n\nThe data comes from production measurements of a real service handling Amazon Ion payloads, so the observed gains reflect real‑world traffic rather than synthetic benchmarks.\n\nGiven these results, would you consider swapping the global allocator as a first step when you see allocator frames in flame graphs?\n\nFull breakdown with sources: https://buildwithsaksham.in/blog/why-tokio-users-should-override-the-default-allocator-perfor"
+}
