@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/if-you-use-tokio-you-should-override-the-default-allocator",
+  "cover": "/blog-covers/if-you-use-tokio-you-should-override-the-default-allocator.png",
+  "title": "If you use Tokio, you should override the default allocator",
+  "sources": [
+    "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+    "https://technop.org/blog/tpde/",
+    "https://github.com/google/anneal"
+  ],
+  "x": "1/ Tokio services can see median latency cut by over 50% just by swapping the allocator.  \n2/ The 99th‑percentile latency dropped roughly 40% after the change.  \n3/ A two‑line global allocator swap was all that was needed.  \nFull breakdown with sources: https://buildwithsaksham.in/blog/if-you-use-tokio-you-should-override-the-default-allocator",
+  "threads": "Hey, have you ever noticed your Rust service’s latency sky‑rocketing in production?  \nTurns out the default glibc allocator can become a huge bottleneck under Tokio’s multithreaded load.  \nSwapping to tikv‑jemallocator halved median latency and shaved 40% off the tail.  \nWhat do you think—worth a quick two‑line change?  \nhttps://buildwithsaksham.in/blog/if-you-use-tokio-you-should-override-the-default-allocator",
+  "linkedin": "What if a two‑line code change could halve the median latency of a high‑throughput Tokio service? Matthew Pope’s recent guest post shows exactly that.\n\nBy replacing the default glibc malloc with tikv‑jemallocator, the median serialization/deserialization latency dropped by more than 50%, and the 99th‑percentile latency improved by roughly 40%.\n\nThe swap also eliminated the dominant “allocator” frames in flame‑graphs, confirming that global‑lock contention was the root cause. Across payloads from 40 kB to 400 kB, the performance gains remained consistent.\n\n“Swapping the allocator cut median latency by over half and reduced tail latency by about two‑fifths.”  \n\nThis matters because allocator contention can erode the concurrency benefits of async runtimes, turning fast paths into latency spikes that break SLA guarantees.\n\nThe data reflects measurements from realistic production loads; results may vary with different workloads or environments.\n\nWould you try a global allocator change in your own multithreaded Rust services?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/if-you-use-tokio-you-should-override-the-default-allocator"
+}
