@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/openwrt-security-support-policy-update-what-embedded-develop",
+  "cover": "/blog-covers/openwrt-security-support-policy-update-what-embedded-develop.png",
+  "title": "OpenWrt Security Support Policy Update: What Embedded Developers Need to Know",
+  "sources": [
+    "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+    "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+    "https://elm-lang.org/news/proofs-for-free"
+  ],
+  "x": "1/ OpenWrt will drop security updates for every release older than 25.12, ending support for 24.10 in just two weeks.  \n2/ The long‑standing security‑advisories wiki page is being retired; future patches will appear in release notes and GitHub advisories.  \n3/ Only the current stable series (25.12) and the main development branch will receive security fixes until the next major release in February 2027.  \nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/openwrt-security-support-policy-update-what-embedded-develop",
+  "threads": "Hey, did you see OpenWrt just cut security support for all versions older than 25.12?  \nThat means 24.10 and everything before it are now exposed with no more patches.  \nYou’ll need to upgrade to 25.12 or jump to the main branch ASAP.  \nWhat’s your plan for handling this?  \nhttps://buildwithsaksham.in/blog/openwrt-security-support-policy-update-what-embedded-develop",
+  "linkedin": "OpenWrt just announced a major shift in its security‑support model, and it affects every embedded project still on a stable release.\n\nStarting with the upcoming 25.12 release, only the current stable series and the main development branch will receive security fixes. All older releases—including 24.10, which reached end‑of‑life in September 2026—are now officially unsupported.\n\nThe policy change also retires the dedicated “Security Advisories” wiki page. Future security patches will be documented in regular release notes and GitHub Security Advisories instead.\n\nThis move is driven by limited volunteer resources; maintaining multiple legacy branches was unsustainable. By focusing on a single stable line, the community aims to provide faster, more reliable security updates.\n\nFor developers, the practical impact is clear: devices still running 24.10 or any earlier version must be upgraded to 25.12 or moved to the rolling main branch to stay protected.\n\nGiven these changes, how will you adjust your firmware rollout strategy?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/openwrt-security-support-policy-update-what-embedded-develop"
+}
