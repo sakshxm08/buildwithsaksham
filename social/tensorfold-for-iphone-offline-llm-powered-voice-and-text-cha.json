@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/tensorfold-for-iphone-offline-llm-powered-voice-and-text-cha",
+  "cover": "/blog-covers/tensorfold-for-iphone-offline-llm-powered-voice-and-text-cha.png",
+  "title": "TensorFold for iPhone: Offline LLM-Powered Voice and Text Chat on Mobile",
+  "sources": [
+    "https://github.com/ThinkOffApp/tensorfold-iphone",
+    "https://github.com/liebridunin1973/meshmuse",
+    "https://github.com/MANMAY01-bug/local-llm-chat-ui"
+  ],
+  "x": "1/ An iPhone 16 Pro Max can run a 35‑billion‑parameter LLM entirely offline.  \n\n2/ The flash‑streamed engine keeps peak RAM at about 4.3 GiB, fitting comfortably in an 8 GB device.  \n\n3/ Real‑time spoken interaction reaches 5.2–5.8 tokens per second over three turns, even in airplane mode.  \n\nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/tensorfold-for-iphone-offline-llm-powered-voice-and-text-cha",
+  "threads": "Wow, the new TensorFold preview lets an iPhone 16 Pro Max run a 35 B LLM offline.  \nIt streams the model into a 1.5 GB cache, staying under 4.3 GiB RAM.  \nAnd it answers spoken questions at about 5‑6 tokens per second, no network needed.  \nWhat could you build with that?  \nhttps://buildwithsaksham.in/blog/tensorfold-for-iphone-offline-llm-powered-voice-and-text-cha",
+  "linkedin": "TensorFold’s latest preview shows an iPhone 16 Pro Max running the 35‑billion‑parameter Qwen4‑35B‑A3B model completely offline.\n\nThe flash‑streamed mixture‑of‑experts engine streams active experts into a 1.5 GB cache, keeping peak memory usage around 4.3 GiB on a device with 8 GB RAM.\n\nIn a short benchmark recorded on 8 December 2026, the model generated between 5.2 and 5.8 tokens per second over three spoken turns, all while the phone was in airplane mode.\n\nThe integration also uses Apple’s on‑device SFSpeechRecognizer and AVSpeechSynthesizer, creating a hands‑free voice‑chat loop that re‑opens the microphone after each answer.\n\nThis matters because it demonstrates that large‑scale language models can be deployed on consumer‑grade iOS hardware without any cloud backend, opening possibilities for privacy‑preserving assistants and offline AI tools.\n\nA limitation to note is that the demo runs on a single iPhone 16 Pro Max; performance may vary on other Apple‑silicon devices.\n\nHow might developers leverage fully offline LLMs for new mobile experiences?\n\nFull breakdown with sources: https://buildwithsaksham.in/blog/tensorfold-for-iphone-offline-llm-powered-voice-and-text-cha"
+}
