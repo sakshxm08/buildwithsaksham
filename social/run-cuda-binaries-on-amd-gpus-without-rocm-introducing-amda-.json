@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/run-cuda-binaries-on-amd-gpus-without-rocm-introducing-amda-",
+  "cover": "/blog-covers/run-cuda-binaries-on-amd-gpus-without-rocm-introducing-amda-.png",
+  "title": "Run CUDA Binaries on AMD GPUs Without ROCm – Introducing AMDA (Pure Rust)",
+  "sources": [
+    "https://github.com/cleett/amda",
+    "https://github.com/Generated-Computers/GCPU",
+    "https://go.dev/blog/llm-era"
+  ],
+  "x": "1/ A 10 MiB Rust runtime can run unmodified CUDA binaries on AMD GPUs, beating stock ROCm by up to 1.28× on LLM inference.  \n\n2/ The runtime talks directly to /dev/kfd, eliminating the 10–25 GB HIP → ROCr stack.  \n\n3/ Matrix‑core GEMM performance stays within 1 % of ROCm on BF16 and FP8 workloads.  \n\nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/run-cuda-binaries-on-amd-gpus-without-rocm-introducing-amda-",
+  "threads": "Hey, have you seen the new Rust‑only stack that runs CUDA binaries on AMD GPUs?  \nIt’s only 10 MiB, skips the massive ROCm install, and even outperforms ROCm on llama.cpp token throughput.  \nCould this be the game‑changer for cross‑vendor AI workloads?  \nhttps://buildwithsaksham.in/blog/run-cuda-binaries-on-amd-gpus-without-rocm-introducing-amda-",
+  "linkedin": "A brand‑new Rust‑only stack called AMDA can execute unmodified CUDA binaries on AMD GPUs, and early benchmarks show it outpaces the traditional ROCm stack.\n\nOn a MI300X, the Qwen2.5‑0.5B decode benchmark reaches 1,007 tokens per second with AMDA, a 1.28× speedup over the ROCm baseline of 788 tokens per second.\n\nThe runtime replaces the 10–25 GB HIP → CLR → ROCr stack with a single 10 MiB binary that talks straight to /dev/kfd, creates 64‑byte HSA AQL queues, and compiles kernels in as little as 54 µs. Matrix‑core GEMM tests show BF16 performance within 1 % of ROCm and FP8 within 0.99×.\n\n“AMDA delivers a measurable speed advantage on token generation while preserving parity on low‑level matrix‑core operations.”  \n\nThis matters because developers can reuse existing CUDA binaries on AMD hardware without massive dependency overhead, reducing deployment size and operational complexity.\n\nThe performance figures are based on identical hardware, model quantisation, and prompt settings, isolating the runtime as the variable.\n\nWould you consider swapping a ROCm stack for a 10 MiB Rust runtime in your next GPU deployment?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/run-cuda-binaries-on-amd-gpus-without-rocm-introducing-amda-"
+}
