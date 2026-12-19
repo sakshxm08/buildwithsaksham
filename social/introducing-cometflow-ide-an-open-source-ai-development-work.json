@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/introducing-cometflow-ide-an-open-source-ai-development-work",
+  "cover": "/blog-covers/introducing-cometflow-ide-an-open-source-ai-development-work.png",
+  "title": "Introducing Cometflow IDE — An Open-Source AI Development Workspace Built for Developers",
+  "sources": [
+    "https://dev.to/necoz/introducing-cometflow-ide-an-open-source-ai-development-workspace-built-for-developers-5490",
+    "https://dev.to/akhourianmolkumar/same-aes-different-universe-browser-crypto-vs-application-crypto-1534",
+    "https://github.com/NHTanvir/awesome-ai-dev-tools"
+  ],
+  "x": "1/ The new Cometflow IDE lets you run AI models locally on Windows without any cloud API keys.  \n\n2/ It automatically detects a running Ollama server and streams chat with markdown and code‑block rendering.  \n\n3/ All conversation history and settings are saved locally, so you can work offline and keep code private.  \n\nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/introducing-cometflow-ide-an-open-source-ai-development-work",
+  "threads": "Hey, have you seen the new Cometflow IDE?  \nIt’s a Windows‑only desktop app that hooks straight into Ollama, so you can switch models on the fly.  \nEverything stays on your machine—no API keys, no cloud, just local chat history.  \nThink this could change how we prototype AI tools?  \nhttps://buildwithsaksham.in/blog/introducing-cometflow-ide-an-open-source-ai-development-work",
+  "linkedin": "X Studios Ops just announced Cometflow IDE, an open‑source Windows desktop workspace that lets developers run AI models locally.\n\nThe first public milestone detects a running Ollama server, lists installed models, streams chat with markdown and code‑block rendering, and saves conversation history and settings on the user’s machine.\n\nThe app is built with Electron, React, TypeScript and Vite, delivering a lightweight, light‑themed interface that works entirely offline without any API keys.\n\n“Built by developers, for developers” is the guiding principle, with the full code on GitHub inviting community contributions.\n\nThis matters because it removes per‑token costs, latency, and the need to expose proprietary code to external services, giving teams full control over model choice and data privacy.\n\nThe roadmap includes support for multiple AI providers, custom API endpoints, file‑system access, and an integrated terminal to expand the local‑first workflow.\n\nHow would a locally hosted AI IDE impact your development process?\n\nFull breakdown with sources: https://buildwithsaksham.in/blog/introducing-cometflow-ide-an-open-source-ai-development-work"
+}
