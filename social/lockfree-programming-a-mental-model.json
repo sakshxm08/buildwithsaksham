@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/lockfree-programming-a-mental-model",
+  "cover": "/blog-covers/lockfree-programming-a-mental-model.png",
+  "title": "Lockfree Programming: A Mental Model",
+  "sources": [
+    "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "https://arxiv.org/abs/2612.17672",
+    "https://meli-email.org/posts/2026-12-28-Patch-workflow.html"
+  ],
+  "x": "1/ 64‑core AMD Ryzen chips aren’t a single shared memory monster – each core talks over a mesh fabric like a tiny super‑computer.  \n\n2/ A pointer dereference on such a CPU actually sends a 64‑byte cache‑line packet across the on‑chip network.  \n\n3/ In a dual‑socket Ryzen setup you can have up to 256 hardware threads all sharing that same interconnect.  \n\nThe full breakdown with sources is on the blog https://buildwithsaksham.in/blog/lockfree-programming-a-mental-model",
+  "threads": "Ever think a pointer read is just a local memory hit? On modern 64‑core CPUs it’s a hidden message across the chip’s fabric. That changes how lock‑free code behaves. Curious how this impacts performance?  \nhttps://buildwithsaksham.in/blog/lockfree-programming-a-mental-model",
+  "linkedin": "What if every core on a modern AMD Ryzen processor were a tiny computer sending messages to its peers?\n\nA single pointer dereference triggers a 64‑byte cache‑line packet that travels across the on‑chip interconnect, turning a simple load into an implicit send/receive operation.\n\nIn a dual‑socket configuration the platform can expose 64 physical cores, and with SMT enabled that becomes 256 logical threads all competing for the same mesh network.\n\n“Treating the CPU as a tiny super‑computer makes hidden costs explicit.”  \n\nUnderstanding this model lets developers place atomics and data structures to minimise traffic, avoid false sharing, and scale predictably as core counts rise.\n\nThe model is not just academic; it’s essential for writing correct, high‑performance lock‑free code on today’s many‑core hardware.\n\nHow are you adapting your concurrency strategies for these many‑core machines?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/lockfree-programming-a-mental-model"
+}
