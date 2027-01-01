@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/river-1-base-a-2-66-trillion-parameter-open-weight-model-wha",
+  "cover": "/blog-covers/river-1-base-a-2-66-trillion-parameter-open-weight-model-wha.png",
+  "title": "River-1-Base: A 2.66‑Trillion‑Parameter Open‑Weight Model – What It Means for Developers",
+  "sources": [
+    "https://river.ai/river-1-base",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://arxiv.org/abs/2612.48821"
+  ],
+  "x": "River‑1‑Base packs 2.66 trillion parameters but only 52.8 billion are active per token – that’s about 50× sparsity.\n\n2/ The model runs with a native 1 million‑token context window, a scale rarely seen in open‑weight releases.\n\n3/ Training finished in 60 days on 2,304 NVIDIA GB300 GPUs, hitting 57 % MFU and 97.7 % good‑put.\n\n4/ The full pre‑training cost was roughly $7.5 million for 1.38 million GPU‑hours.\n\nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/river-1-base-a-2-66-trillion-parameter-open-weight-model-wha",
+  "threads": "Did you see the new River‑1‑Base model?  \nIt’s a 2.66 trillion‑parameter MoE that only activates 52.8 B per token.  \nTrains in 60 days on 2,304 GPUs with 57 % MFU and a 1 M‑token context.  \nWhat could you build with that kind of scale?  \nhttps://buildwithsaksham.in/blog/river-1-base-a-2-66-trillion-parameter-open-weight-model-wha",
+  "linkedin": "River announced River‑1‑Base, an open‑weight foundation model that challenges the cost and scale of proprietary LLMs.\n\nThe model contains a total of 2.66 trillion parameters, yet only 52.8 billion are active for each token, delivering roughly 50× sparsity. It also supports a native 1 million‑token context window.\n\nTraining was completed in about 60 days by a four‑person team on a cluster of 2,304 NVIDIA GB300 GPUs. The run sustained a 57 % matrix‑multiply‑utilization and achieved 97.7 % rolling good‑put, consuming roughly 1.38 million GPU‑hours.\n\n\"We achieved frontier‑level performance with half the token budget of dense competitors.\" The pre‑training cost is estimated at $7.5 million, far below the multi‑hundred‑million‑dollar budgets of many closed‑source efforts.\n\nThis matters because developers now have access to a publicly available model that combines extreme sparsity, high hardware efficiency, and ultra‑long context, enabling more affordable fine‑tuning and deployment at scale.\n\nGiven these numbers, how will you leverage such efficiency in your own AI projects?  \nFull breakdown with sources: https://buildwithsaksham.in/blog/river-1-base-a-2-66-trillion-parameter-open-weight-model-wha"
+}
