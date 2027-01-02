@@ -1,0 +1,13 @@
+{
+  "link": "https://buildwithsaksham.in/blog/tiny-speech-detection-in-18-kib-of-c-building-ultra-lightwei",
+  "cover": "/blog-covers/tiny-speech-detection-in-18-kib-of-c-building-ultra-lightwei.png",
+  "title": "Tiny Speech Detection in 18 KiB of C: Building Ultra‑Lightweight Audio Classifiers",
+  "sources": [
+    "https://arxiv.org/abs/2612.49265",
+    "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+    "https://river.ai/river-1-base"
+  ],
+  "x": "1/ A streaming VAD that fits in 18 KiB still beats many neural models on false‑alarm rates.  \n\n2/ The library is just 1,532 lines of C99 and runs 801× faster than real time on 10 ms frames.  \n\n3/ Its learned parameters total only 1.29 KiB, less than 1 % of Silero v5’s weight size.  \n\nFull breakdown with sources is on the blog https://buildwithsaksham.in/blog/tiny-speech-detection-in-18-kib-of-c-building-ultra-lightwei",
+  "threads": "Did you know you can get a state‑of‑the‑art voice activity detector that’s only 18 KB?  \n\nIt’s pure C, no neural‑network runtime, and runs hundreds of times faster than real time.  \n\nPerfect for tiny microcontrollers or WebAssembly.  \n\nWhat do you think could you use it for?  \nhttps://buildwithsaksham.in/blog/tiny-speech-detection-in-18-kib-of-c-building-ultra-lightwei",
+  "linkedin": "What if a voice‑activity detector could be as small as a single microcontroller firmware file and still outperform heavyweight neural models? The new code‑vad library, written in 1,532 lines of C99, occupies just 17.9 KiB.\n\nOn a standard development split it achieves a false‑alarm rate at 5 % miss of 0.0777, beating TEN VAD (0.2508) and WebRTC modes (0.5624 / 0.4991) while matching Silero v5’s ROC‑AUC of 0.9764.\n\nThe implementation runs causally on 10 ms frames with a real‑time factor of 0.00125, roughly 801× faster than real time, and uses only 1.29 KiB of quantised Gaussian parameters—under 1 % of Silero v5’s weight size.\n\n“An 18 KB C library can rival megabyte‑scale neural VADs.”  \n\nThis matters because developers can now embed a fully inspectable, deterministic VAD on resource‑constrained devices, improving security, auditability, and deployment flexibility.\n\nThe performance numbers are based on a frozen development split; real‑world conditions may vary.\n\nCould such a tiny, transparent VAD change the way you design edge speech applications?  \n\nFull breakdown with sources: https://buildwithsaksham.in/blog/tiny-speech-detection-in-18-kib-of-c-building-ultra-lightwei"
+}
